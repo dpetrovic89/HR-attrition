@@ -1,17 +1,17 @@
 ---
 title: HR Attrition SQL Showcase
-emoji: �
+emoji: 📊
 colorFrom: red
-colorTo: grey
+colorTo: gray
 sdk: gradio
 sdk_version: 4.44.0
 app_file: app.py
 pinned: false
 license: mit
-short_description: Advanced SQL analytical dashboard showcasing relational logic & cohort analysis
+short_description: SQL dashboard showcasing relational logic & cohort analysis
 ---
 
-# 🔳 HR Attrition SQL Showcase
+# 📊 HR Attrition SQL Showcase
 
 **An advanced analytical dashboard designed to showcase deep SQL knowledge and relational data modeling.** This project transforms raw HR data into actionable insights using complex SQL techniques like CTEs, Window Functions, and multi-table joins.
 
